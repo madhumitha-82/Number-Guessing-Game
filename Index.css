@@ -1,0 +1,45 @@
+body{
+    display:flex;
+    justify-content: center;
+    height:100vh;
+    align-items: center;
+    margin: 0;
+   font-family: 'Courier New', Courier, monospace;
+}
+.game-container{
+    background-color:aliceblue;
+    width:500px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.3);
+    text-align: center;
+}
+.input-container{
+    margin-top:20px;
+}
+input{
+    padding:10px;
+    font-size:16px;
+    width:200px;
+}
+.btn,.Submitbtn{
+    Background: red;
+    color: white; 
+    border: none; 
+    padding: 10px 20px; 
+    border-radius: 5px; 
+    margin: 10px 0; 
+    font-size: 20px; 
+    cursor: pointer; 
+}
+.btn:hover,.Submitbtn:hover{
+    background-color: green;
+}
+.btn:active,.Submitbtn:active{
+    transform: scale(0.95);
+}
+#Message{
+    margin-top: 20px;
+    font-size:20px;
+    font-weight:bold;
+}
